@@ -886,6 +886,10 @@
     .contact-email{font-size:1.3rem;}
     .lang-btn{padding:.25rem .5rem;font-size:.68rem;}
   }
+  @media(max-width:600px){
+    .hero-top{flex-wrap:wrap;gap:1.2rem;}
+    .hero-badge{white-space:nowrap;}
+  }
 </style>
 </head>
 <body>
@@ -917,8 +921,8 @@
       <img src="newpic.png" alt="Vincenzo Boellis" class="hero-photo"/>
       <div class="hero-badge">
         <span class="hero-badge-dot"></span>
-        <span data-lang-it>Disponibile per nuovi progetti · 2026</span>
-        <span data-lang-en>Available for new projects · 2026</span>
+        <span data-lang-it>Disponibile per nuovi progetti · 2027</span>
+        <span data-lang-en>Available for new projects · 2027</span>
       </div>
     </div>
     <h1>
@@ -1125,7 +1129,7 @@
       <div class="skills-block">
         <div class="skills-block-title">Development<br/><em>& Integration</em><small>under the hood</small></div>
         <div class="pills">
-          <span class="pill">REST API</span><span class="pill">SOAP API</span><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">SSJS</span><span class="pill">AMPscript</span><span class="pill">JavaScript</span><span class="pill">Chrome Extension Dev</span>
+          <span class="pill">REST API</span><span class="pill">SOAP API</span><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">SSJS</span><span class="pill">AMPscript</span><span class="pill">JavaScript</span><span class="pill">Browser Extension Dev</span>
         </div>
       </div>
     </div>
@@ -1377,14 +1381,15 @@
     <div class="project-card">
       <div class="project-inner">
         <div>
-          <span class="proj-tag">★ LIVE ON CHROME WEB STORE · 4.7</span>
+          <span class="proj-tag">★ LIVE · CHROME 4.7 · FIREFOX</span>
           <h3>SFMC <em>Inspector</em></h3>
           <p class="proj-desc">
-            <span data-lang-it>Una Chrome Extension costruita da zero per potenziare il workflow dei professionisti SFMC. Sfoglia <strong style="color:var(--text);">Data Extensions, Automazioni e Journey</strong> della tua org direttamente dal browser, con conteggio righe e ricerca rapida. Include un <strong style="color:var(--text);">Linter</strong> per validare SQL e AMPScript. Autenticazione automatica via sessione SFMC: nessuna credenziale da inserire.</span>
-            <span data-lang-en>A Chrome Extension built from scratch to empower the SFMC professional workflow. Browse <strong style="color:var(--text);">Data Extensions, Automations and Journeys</strong> in your org directly from the browser, with row counts and quick search. Includes a built-in <strong style="color:var(--text);">Linter</strong> to validate SQL and AMPScript. Automatic authentication via SFMC session: no credentials required.</span>
+            <span data-lang-it>Un'estensione per Chrome e Firefox costruita da zero per potenziare il workflow dei professionisti SFMC. Sfoglia <strong style="color:var(--text);">Data Extensions, Automazioni e Journey</strong> della tua org direttamente dal browser, con conteggio righe e ricerca rapida. Include un <strong style="color:var(--text);">Linter</strong> per validare SQL e AMPScript. Autenticazione automatica via sessione SFMC: nessuna credenziale da inserire.</span>
+            <span data-lang-en>A Chrome and Firefox extension built from scratch to empower the SFMC professional workflow. Browse <strong style="color:var(--text);">Data Extensions, Automations and Journeys</strong> in your org directly from the browser, with row counts and quick search. Includes a built-in <strong style="color:var(--text);">Linter</strong> to validate SQL and AMPScript. Automatic authentication via SFMC session: no credentials required.</span>
           </p>
           <div class="proj-pills">
             <span class="proj-pill">Chrome Extension</span>
+            <span class="proj-pill">Firefox Add-on</span>
             <span class="proj-pill">JavaScript</span>
             <span class="proj-pill">SFMC REST API</span>
             <span class="proj-pill">SQL Linter</span>
@@ -1395,6 +1400,10 @@
             <a href="https://chromewebstore.google.com/detail/lljfkobpodlajfnkikekolokldggefci" target="_blank" class="btn btn-primary" style="font-size:.82rem;padding:.65rem 1.2rem;">
               <span data-lang-it>⬇ Aggiungi a Chrome</span>
               <span data-lang-en>⬇ Add to Chrome</span>
+            </a>
+            <a href="https://addons.mozilla.org/en-US/firefox/addon/sfmc-inspector/" target="_blank" rel="noopener" class="btn btn-primary" style="font-size:.82rem;padding:.65rem 1.2rem;">
+              <span data-lang-it>⬇ Aggiungi a Firefox</span>
+              <span data-lang-en>⬇ Add to Firefox</span>
             </a>
             <a href="https://github.com/vincenzoboellis/sfmc-inspector" target="_blank" class="btn btn-outline" style="font-size:.82rem;padding:.65rem 1.2rem;">★ View on GitHub</a>
             <a href="https://vincenzoboellis.github.io/sfmc-inspector/sfmc-inspector/privacy-policy.html" target="_blank" class="btn btn-outline" style="font-size:.82rem;padding:.65rem 1.2rem;">Privacy Policy</a>
